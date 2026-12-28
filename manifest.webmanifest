@@ -1,0 +1,59 @@
+{
+ "name": "Zamanyolu: YKS, KPSS ve AGS Tarih",
+ "short_name": "Zamanyolu",
+ "description": "YKS, KPSS ve AGS Tarih için ÖSYM odaklı çalışma seti.",
+ "lang": "tr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f4ff",
+ "theme_color": "#4f46e5",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./",
+ "screenshots": [
+  {
+   "src": "screenshots/s2.jpg",
+   "sizes": "540x960",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Bugün planı"
+  },
+  {
+   "src": "screenshots/s3.jpg",
+   "sizes": "540x960",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Konu anlatımı"
+  },
+  {
+   "src": "screenshots/s5.jpg",
+   "sizes": "540x960",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "İlerleme ve rozetler"
+  }
+ ]
+}
